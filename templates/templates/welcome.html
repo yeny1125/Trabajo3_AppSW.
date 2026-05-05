@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bienvenida</title>
+    <style>
+        body { font-family: sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; background: #f0f2f5; margin: 0; }
+        .card { 
+            background: white; 
+            padding: 20px; 
+            border-radius: 12px; 
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+            text-align: center;
+            width: 300px; /* Tamaño pequeño */
+        }
+        .user-img { width: 60px; border-radius: 50%; margin-bottom: 10px; }
+        h2 { margin: 10px 0; font-size: 1.2rem; color: #333; }
+        p { color: #666; font-size: 0.9rem; }
+        .logout-btn { 
+            display: inline-block; margin-top: 15px; padding: 8px 16px;
+            background: #ff4d4f; color: white; text-decoration: none; border-radius: 6px; font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img class="user-img" src="{{ user.picture }}" alt="Profile">
+        <h2>¡Hola, {{ user.nickname }}!</h2>
+        <p>Has iniciado sesión correctamente.</p>
+        <a href="/logout" class="logout-btn">Cerrar Sesión</a>
+    </div>
+</body>
+</html>
